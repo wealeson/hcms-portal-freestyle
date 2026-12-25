@@ -1,0 +1,6 @@
+{
+  "name": "HCMS 住户门户",
+  "description": "小区业委会治理与住户服务门户，支持住户查公示、参与征询、浏览动态与绑房，以及委员处理发文、议题、会议、用章与公共收益管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
